@@ -1,9 +1,9 @@
+
 # MERN Login And Register With JSON Web Token - Authentication System
 
 [![Sponsored by Aleksandar Kuzmanović. Explore 158 storefront designs, preview an electronics catalogue, or hire me to adapt and launch your store.](sponsor.svg)](https://www.kuzmanovicaleksandar.com/en/enterprise-solutions)
 
-[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/dcb9072e-e9c2-45cb-a875-f31279c52c65" />](https://www.kuzmanovicaleksandar.com/en)
-
+[<img width="3168" height="792" alt="banner-linkedin-v2-hands-low" src="https://github.com/user-attachments/assets/93502d9c-9ff8-4e75-9a48-635551aa29ba" />](https://www.kuzmanovicaleksandar.com/en)
 
 ![login register mern 1](https://github.com/Kuzma02/MERN-Login-And-Register-With-JSON-Web-Token/assets/138793624/057541be-e8ab-4489-996d-117290a85c5a)
 
